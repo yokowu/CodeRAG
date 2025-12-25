@@ -1,0 +1,9 @@
+/workspace/code-indexer/target/debug/deps/tree_sitter_python-b96102f3c71ceec1.d: /.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/lib.rs /.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/../../grammar.js /.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/../../queries/highlights.scm /.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/../../src/node-types.json /.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/../../queries/tags.scm
+
+/workspace/code-indexer/target/debug/deps/libtree_sitter_python-b96102f3c71ceec1.rmeta: /.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/lib.rs /.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/../../grammar.js /.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/../../queries/highlights.scm /.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/../../src/node-types.json /.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/../../queries/tags.scm
+
+/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/lib.rs:
+/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/../../grammar.js:
+/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/../../queries/highlights.scm:
+/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/../../src/node-types.json:
+/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tree-sitter-python-0.20.4/bindings/rust/../../queries/tags.scm:
